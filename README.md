@@ -12,13 +12,13 @@ Each project demonstrates the use of data science, machine learning, and deep le
 
 | 🔢 No. | 🧠 Project Name                   | 👩‍💻 Developer | 🌐 Live App Link (.hf.space)                                                                                                       |
 | :----: | :-------------------------------- | :-------------- | :--------------------------------------------------------------------------------------------------------------------------------- |
-|    1   | Drug Recommendation System        | Aarthi-Raju     | [https://aarthi--raju-drug-recommendation-system.hf.space](https://aarthi--raju-drug-recommendation-system.hf.space)               |
-|    2   | Podcast Listening Time Prediction | Aarthi-Raju     | [https://aarthi--raju-podcast-listening-time-prediction.hf.space](https://aarthi--raju-podcast-listening-time-prediction.hf.space) |
-|    3   | Flight Ticket Price Prediction    | Aarthi-Raju     | [https://aarthi--raju-flight-ticket-price-prediction.hf.space](https://aarthi--raju-flight-ticket-price-prediction.hf.space)       |
-|    4   | Crop Yield Prediction             | Dev-20          | [https://dev--20-crop-yield-prediction.hf.space](https://dev--20-crop-yield-prediction.hf.space)                                   |
+|    1   | Drug Recommendation System        | Aarthi-Raju     | [https://aarthi-raju-drug-recommendation-system.hf.space](https://aarthi-raju-drug-recommendation-system.hf.space)               |
+|    2   | Podcast Listening Time Prediction | Aarthi-Raju     | [https://aarthi-raju-podcast-listening-time-prediction.hf.space](https://aarthi-raju-podcast-listening-time-prediction.hf.space) |
+|    3   | Flight Ticket Price Prediction    | Aarthi-Raju     | [https://aarthi-raju-flight-ticket-price-prediction.hf.space](https://aarthi-raju-flight-ticket-price-prediction.hf.space)       |
+|    4   | Crop Yield Prediction             | Dev-20          | [https://dev-20-crop-yield-prediction.hf.space](https://dev-20-crop-yield-prediction.hf.space)                                   |
 |    5   | Water Portability                 | haribabudatapro | [https://haribabudatapro-water-portability.hf.space](https://haribabudatapro-water-portability.hf.space)                           |
-|    6   | Big Mart Sales Prediction         | DINESH-DATAPRO  | [https://dinesh--datapro-big-mart.hf.space](https://dinesh--datapro-big-mart.hf.space)                                             |
-|    7   | Healthcare Prediction System      | DINESH-DATAPRO  | [https://dinesh--datapro-health-care.hf.space](https://dinesh--datapro-health-care.hf.space)                                       |
+|    6   | Big Mart Sales Prediction         | DINESH-DATAPRO  | [https://dinesh-datapro-big-mart.hf.space](https://dinesh-datapro-big-mart.hf.space)                                             |
+|    7   | Healthcare Prediction System      | DINESH-DATAPRO  | [https://dinesh-datapro-health-care.hf.space](https://dinesh-datapro-health-care.hf.space)                                       |
 
 ---
 
